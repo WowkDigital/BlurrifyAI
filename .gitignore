@@ -1,0 +1,20 @@
+# Git Ignore for Blurrify AI
+
+# Result directories
+results/
+anonymized_photos.zip
+
+# System files
+.DS_Store
+Thumbs.db
+*.log
+
+# Temp files
+*.tmp
+*.bak
+
+# Environment / Local settings
+.env
+.idea/
+.vscode/
+node_modules/
